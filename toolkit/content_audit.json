@@ -1,0 +1,40 @@
+[
+  {
+    "edition": "reference",
+    "articles": 21,
+    "details": 10,
+    "images": 7,
+    "detail_words": [
+      351,
+      351,
+      353,
+      362,
+      346,
+      363,
+      217,
+      207,
+      224,
+      270
+    ],
+    "subheadings_in_details": 45
+  },
+  {
+    "edition": "new_source",
+    "articles": 11,
+    "details": 10,
+    "images": 6,
+    "detail_words": [
+      149,
+      145,
+      128,
+      133,
+      136,
+      123,
+      134,
+      137,
+      113,
+      126
+    ],
+    "subheadings_in_details": 0
+  }
+]
