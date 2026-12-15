@@ -1,0 +1,20 @@
+{
+  "css_identical": true,
+  "deep_dives_text_preserved": true,
+  "image_urls_preserved": true,
+  "desktop_width": 1512,
+  "mobile_width": 390,
+  "horizontal_overflow": false,
+  "expand_all_count": 10,
+  "collapse_all_count": 0,
+  "network_unique_urls_checked": 52,
+  "network_errors": 0,
+  "missing_inline_figures": [
+    "Hα видна в поляризованном свете. Насколько убедителен поворот PA?",
+    "NGC 1068. Потеря нейтронов меняет цену заданного потока нейтрино",
+    "PKS 0446+11. Что ограничивают 5,6 часа после алерта",
+    "TXS 0506+056. Откуда взялись 0,3% для IC170922A"
+  ],
+  "cloud_execution_tested": false,
+  "token_usage": null
+}
