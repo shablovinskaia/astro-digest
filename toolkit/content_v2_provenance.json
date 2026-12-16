@@ -1,0 +1,55 @@
+{
+  "scope": "Revision of previously selected 10–15 December content, not a fresh announcement search",
+  "papers": [
+    {
+      "id": "2612.15471",
+      "source_url": "https://arxiv.org/html/2612.15471v1",
+      "full_text_sha256": "871c5f307b09a792e4934b4ee6cc37c85594d2ec1bd527c89ba804de58eb57f3"
+    },
+    {
+      "id": "2612.22344",
+      "source_url": "https://arxiv.org/html/2612.22344v1",
+      "full_text_sha256": "f57f31c02c174812460a64c719c3de7df520690cab0570d588b2070cc97ee10d"
+    },
+    {
+      "id": "2612.15630",
+      "source_url": "https://arxiv.org/html/2612.15630v1",
+      "full_text_sha256": "e29258c58caafd2b4f8f6a503d06d51ff988eede4a068e16d9bff1d03c9bccc3"
+    },
+    {
+      "id": "2612.16827",
+      "source_url": "https://arxiv.org/html/2612.16827v1",
+      "full_text_sha256": "19eb157f5b4c3496086dab257fee53ecce5d45d637c8d16d00f60d3869700132"
+    },
+    {
+      "id": "2612.16503",
+      "source_url": "https://arxiv.org/html/2612.16503v1",
+      "full_text_sha256": "4ab6765ab2d1b3a98bb0a9e61210e3488773fc5a187d8f81eaf41fe5c8806cf8"
+    },
+    {
+      "id": "2612.18888",
+      "source_url": "https://arxiv.org/html/2612.18888v1",
+      "full_text_sha256": "a0831f57f6ed74e9d87545062c48620aaeee594fe41a3e8ebb497075b34d0a51"
+    },
+    {
+      "id": "2612.16513",
+      "source_url": "https://arxiv.org/html/2612.16513v1",
+      "full_text_sha256": "d5d8cd899b39f4a77f0aa99400b88dec639a5edc5582f83552e1285165a91bac"
+    },
+    {
+      "id": "2612.22595",
+      "source_url": "https://arxiv.org/html/2612.22595v1",
+      "full_text_sha256": "0fcca66a956642c05692cce75c3f95eb64a16e8c08e8da43ef28001f148dee4c"
+    },
+    {
+      "id": "2612.22241",
+      "source_url": "https://arxiv.org/html/2612.22241v1",
+      "full_text_sha256": "3690c3614c7ff4635a0b92ad554b85685db14a07d3fad64d944b0d938fea3beb"
+    },
+    {
+      "id": "2612.20660",
+      "source_url": "https://arxiv.org/html/2612.20660v1",
+      "full_text_sha256": "e1641a50bf9562c1d4106514bf5d59dde530a90ae3aa9ddacb8141d66e0c0902"
+    }
+  ]
+}

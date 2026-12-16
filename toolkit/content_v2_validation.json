@@ -1,0 +1,292 @@
+{
+  "structural_errors": [],
+  "images": 15,
+  "details": 10,
+  "urls": [
+    {
+      "url": "https://arxiv.org/abs/2612.13833",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.13850",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.14052",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.14105",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.14781",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15003",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15471",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15630",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.16503",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.16513",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.16827",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.18888",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19319",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.20660",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.22241",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.22344",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.22595",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.15471v1",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.15471v1#S3.F1",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.15471v1#S3.F2",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.15471v1#S3.F5",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.15630v1",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.15630v1#S2.F1",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.16503v1",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.16503v1#S3.F5",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.16513v1",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.16513v1#S2.F1",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.16827v1",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.16827v1#S3.F1",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.18340v1#A1.F1",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.18888v1",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.18888v1#S5.F16",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.20660v1",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.20660v1#S5.F4",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.22241v1",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.22241v1#S4.F4",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.22344v1",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.22344v1#S3.F3",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.22595v1",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.22595v1#S4.F10",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.13833",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.13850",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.14052",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.14105",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.14781",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.15003",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.15471",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.15630",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.16503",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.16513",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.16827",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.18888",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.19319",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.20660",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.22241",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.22344",
+      "status": 200,
+      "type": "application/pdf"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.22595",
+      "status": 200,
+      "type": "application/pdf"
+    }
+  ]
+}

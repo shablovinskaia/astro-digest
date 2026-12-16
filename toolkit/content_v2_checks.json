@@ -1,0 +1,78 @@
+{
+  "errors": [],
+  "warnings": [
+    "Word counts and structure do not certify scientific accuracy or Russian prose quality."
+  ],
+  "main_articles": [
+    {
+      "id": "p412",
+      "summary_words": 76,
+      "detail_words": 297,
+      "ratio": 3.91,
+      "figures": 4
+    },
+    {
+      "id": "p25",
+      "summary_words": 69,
+      "detail_words": 308,
+      "ratio": 4.46,
+      "figures": 1
+    },
+    {
+      "id": "p386",
+      "summary_words": 67,
+      "detail_words": 278,
+      "ratio": 4.15,
+      "figures": 1
+    },
+    {
+      "id": "p308",
+      "summary_words": 69,
+      "detail_words": 306,
+      "ratio": 4.43,
+      "figures": 1
+    },
+    {
+      "id": "p324",
+      "summary_words": 66,
+      "detail_words": 301,
+      "ratio": 4.56,
+      "figures": 1
+    },
+    {
+      "id": "p183",
+      "summary_words": 71,
+      "detail_words": 300,
+      "ratio": 4.23,
+      "figures": 1
+    },
+    {
+      "id": "p323",
+      "summary_words": 71,
+      "detail_words": 306,
+      "ratio": 4.31,
+      "figures": 1
+    },
+    {
+      "id": "p18",
+      "summary_words": 72,
+      "detail_words": 285,
+      "ratio": 3.96,
+      "figures": 1
+    },
+    {
+      "id": "p29",
+      "summary_words": 76,
+      "detail_words": 300,
+      "ratio": 3.95,
+      "figures": 1
+    },
+    {
+      "id": "p84",
+      "summary_words": 65,
+      "detail_words": 272,
+      "ratio": 4.18,
+      "figures": 1
+    }
+  ]
+}

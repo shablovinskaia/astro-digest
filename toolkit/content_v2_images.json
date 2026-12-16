@@ -1,0 +1,107 @@
+[
+  {
+    "source": "https://arxiv.org/html/2612.15471v1/FBQSJ1644+2619.png",
+    "path": "assets/content-v2/4169c4c0f120ec5cb7a3.png",
+    "sha256": "4169c4c0f120ec5cb7a34f6b6e02d8886000ed952f5e449ed78d03f2e0ec83b5",
+    "mime": "image/png",
+    "bytes": 152226
+  },
+  {
+    "source": "https://arxiv.org/html/2612.15471v1/TXS2116-077.png",
+    "path": "assets/content-v2/898ef9711dc057afd0e5.png",
+    "sha256": "898ef9711dc057afd0e50340375393ec6895ef22c47a55ed24ef240392ff8083",
+    "mime": "image/png",
+    "bytes": 139364
+  },
+  {
+    "source": "https://arxiv.org/html/2612.15471v1/FBQS_Direct_polarized.png",
+    "path": "assets/content-v2/7b2874505725eb523d43.png",
+    "sha256": "7b2874505725eb523d43ad4f8b05ebe9c19d2b24a0ea4e15613a5b2d200ca265",
+    "mime": "image/png",
+    "bytes": 96636
+  },
+  {
+    "source": "https://arxiv.org/html/2612.15471v1/TXS_direct_polarized.png",
+    "path": "assets/content-v2/d1c20b141716614ad123.png",
+    "sha256": "d1c20b141716614ad1231c51990b9ab06fd9562a306e9f5ce24ccd1069ac4579",
+    "mime": "image/png",
+    "bytes": 101109
+  },
+  {
+    "source": "https://arxiv.org/html/2612.22344v1/model_a_multimessenger_spectra.svg",
+    "path": "assets/content-v2/b756a71f04bf3dbe56a7.svg",
+    "sha256": "b756a71f04bf3dbe56a70e21e60a394af9f8af9e133bc0af63554edccafe24ce",
+    "mime": "image/svg+xml",
+    "bytes": 141606
+  },
+  {
+    "source": "https://arxiv.org/html/2612.15630v1/dflux_ul.png",
+    "path": "assets/content-v2/680c3f26d49df3ab6199.png",
+    "sha256": "680c3f26d49df3ab619977e7c02c35573df07c495c019078224b9d1f05a1b382",
+    "mime": "image/png",
+    "bytes": 19907
+  },
+  {
+    "source": "https://arxiv.org/html/2612.16827v1/secondorderFlare_v2.svg",
+    "path": "assets/content-v2/7805d2d8a91befb6ef38.svg",
+    "sha256": "7805d2d8a91befb6ef3853d3593a2902f90f71c2c4c8b5c7fea1e92eeee1bb52",
+    "mime": "image/svg+xml",
+    "bytes": 508280
+  },
+  {
+    "source": "https://arxiv.org/html/2612.16503v1/afsm.png",
+    "path": "assets/content-v2/7327c108c8170c3a8507.png",
+    "sha256": "7327c108c8170c3a850777b4a883f4de822d96bb72c2a6f0b845b1341054ef41",
+    "mime": "image/png",
+    "bytes": 295002
+  },
+  {
+    "source": "https://arxiv.org/html/2612.18888v1/transient_Gaia18cji.png",
+    "path": "assets/content-v2/b93998fca970125deb1d.png",
+    "sha256": "b93998fca970125deb1dda4a3a2f4e233bf55fdcc57160d321130c0186c9e924",
+    "mime": "image/png",
+    "bytes": 183365
+  },
+  {
+    "source": "https://arxiv.org/html/2612.16513v1/amp_and_cph.png",
+    "path": "assets/content-v2/29488690fe78ae3cad20.png",
+    "sha256": "29488690fe78ae3cad204af0c67bb839dfa52fe658b5d5b7352506ce648c1e45",
+    "mime": "image/png",
+    "bytes": 248108
+  },
+  {
+    "source": "https://arxiv.org/html/2612.22595v1/Figures/Analysis_figs/argbeta2_vs_spin_by_p_pol.png",
+    "path": "assets/content-v2/087bb8e37e6208fccd14.png",
+    "sha256": "087bb8e37e6208fccd14da9513b49206620f3ddb822e4c4fc9bc86f26de5639b",
+    "mime": "image/png",
+    "bytes": 144374
+  },
+  {
+    "source": "https://arxiv.org/html/2612.22241v1/figures/corner_both_branches.png",
+    "path": "assets/content-v2/9b7f7491986e269efad8.png",
+    "sha256": "9b7f7491986e269efad8349d13d994404b3c633429b45b1d6c4a66bd32a85c45",
+    "mime": "image/png",
+    "bytes": 101194
+  },
+  {
+    "source": "https://arxiv.org/html/2612.20660v1/modelling_frlags.png",
+    "path": "assets/content-v2/bc00a10059d5056d207d.png",
+    "sha256": "bc00a10059d5056d207d284570ca57ccb5a4a567cfe342a859c23d60df98b4db",
+    "mime": "image/png",
+    "bytes": 2791985
+  },
+  {
+    "source": "https://arxiv.org/html/2612.18340v1/xrg_1_mk.png",
+    "path": "assets/content-v2/819c75ae5a6e2c9969f2.png",
+    "sha256": "819c75ae5a6e2c9969f23d8e89049c52f69f37d338c0eea4813cd7b26544361b",
+    "mime": "image/png",
+    "bytes": 79652
+  },
+  {
+    "source": "https://arxiv.org/html/2612.18340v1/xrg_1_spi.png",
+    "path": "assets/content-v2/70c8790d16ffd829ba41.png",
+    "sha256": "70c8790d16ffd829ba4130edec436385bc0d5298457448411ca7696210c94025",
+    "mime": "image/png",
+    "bytes": 67916
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "scope": "Content revision of existing selection, no new all-arXiv search",
+  "reference_css_unchanged": true,
+  "desktop_width": 1512,
+  "mobile_width": 390,
+  "horizontal_overflow": false,
+  "expand_all": 10,
+  "collapse_all": 0,
+  "individual_detail_toggle": true,
+  "main_analyses": 10,
+  "detail_subsections": 40,
+  "original_figure_panels": 15,
+  "original_figure_bytes": 5070724,
+  "sections": [
+    "main",
+    "more",
+    "people",
+    "imageweek"
+  ],
+  "limitations": [
+    "Mechanical checks do not certify scientific validity; main text was editorially reviewed against primary sources.",
+    "Short notes preserve the earlier scientific selection and were rewritten for clarity; they are not presented as new full-text analyses.",
+    "Announcement completeness and new post-15-December papers were outside this revision.",
+    "This was a local content revision; the existing cloud delivery test is a separate execution."
+  ],
+  "token_usage": "Exact usage statistics unavailable"
+}
