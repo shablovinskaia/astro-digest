@@ -15,6 +15,12 @@
           "stage": "arxiv",
           "state": "ok",
           "found": 415
+        },
+        {
+          "at": "2026-12-18T08:00:15.744169+00:00",
+          "stage": "selection",
+          "state": "ok",
+          "selected": 13
         }
       ]
     }
