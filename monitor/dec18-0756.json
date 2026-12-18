@@ -21,6 +21,13 @@
           "stage": "selection",
           "state": "ok",
           "selected": 13
+        },
+        {
+          "at": "2026-12-18T08:00:35.896844+00:00",
+          "stage": "analysis",
+          "state": "running",
+          "done": 1,
+          "total": 2
         }
       ]
     }
