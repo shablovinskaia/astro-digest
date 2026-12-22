@@ -41,6 +41,11 @@
           "stage": "render",
           "state": "ok",
           "selected": 14
+        },
+        {
+          "at": "2026-12-22T13:14:17.873791+00:00",
+          "stage": "publish",
+          "state": "running"
         }
       ]
     }
