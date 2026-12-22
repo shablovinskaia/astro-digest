@@ -28,6 +28,13 @@
           "state": "running",
           "done": 1,
           "total": 2
+        },
+        {
+          "at": "2026-12-22T13:11:06.612499+00:00",
+          "stage": "analysis",
+          "state": "ok",
+          "done": 2,
+          "total": 2
         }
       ]
     }
