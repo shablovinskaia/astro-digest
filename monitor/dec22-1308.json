@@ -35,6 +35,12 @@
           "state": "ok",
           "done": 2,
           "total": 2
+        },
+        {
+          "at": "2026-12-22T13:13:47.264396+00:00",
+          "stage": "render",
+          "state": "ok",
+          "selected": 14
         }
       ]
     }
