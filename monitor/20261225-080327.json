@@ -14,6 +14,28 @@
           "at": "2026-12-25T08:04:55.708569+00:00",
           "stage": "arxiv",
           "state": "running"
+        },
+        {
+          "at": "2026-12-25T08:05:55.106116+00:00",
+          "stage": "arxiv",
+          "state": "ok",
+          "found": 285
+        },
+        {
+          "at": "2026-12-25T08:05:55.106817+00:00",
+          "stage": "selection",
+          "state": "ok",
+          "found": 285,
+          "selected": 14
+        },
+        {
+          "at": "2026-12-25T08:05:55.107185+00:00",
+          "stage": "analysis",
+          "state": "running",
+          "found": 285,
+          "selected": 14,
+          "done": 0,
+          "total": 2
         }
       ]
     }
