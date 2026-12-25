@@ -59,6 +59,20 @@
           "at": "2026-12-25T08:07:29.940351+00:00",
           "stage": "render",
           "state": "running"
+        },
+        {
+          "at": "2026-12-25T08:10:09.003858+00:00",
+          "stage": "render",
+          "state": "ok",
+          "found": 285,
+          "selected": 14,
+          "done": 2,
+          "total": 2
+        },
+        {
+          "at": "2026-12-25T08:10:09.004420+00:00",
+          "stage": "publish",
+          "state": "running"
         }
       ]
     }
